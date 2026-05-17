@@ -1,0 +1,19 @@
+# Excel 临时文件
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 敏感配置
+*.key
+*.token
+.env
