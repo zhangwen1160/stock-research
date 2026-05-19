@@ -1,19 +1,21 @@
-# Excel 临时文件
-~$*.xlsx
-~$*.xls
-*.tmp
+# WorkBuddy
+.workbuddy/blobs/
+.workbuddy/clipboard-images/
+.workbuddy/brain/
+.workbuddy/app/
+.workbuddy/artifact-index/
+.workbuddy/binaries/
 
 # Python
 __pycache__/
 *.pyc
-.venv/
+*.pyo
+*.egg-info/
 
-# 系统文件
-Thumbs.db
-.DS_Store
-desktop.ini
+# Data
+stock_data/
+tessdata/
 
-# 敏感配置
-*.key
-*.token
-.env
+# Temp
+*.tmp
+*.temp
